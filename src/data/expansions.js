@@ -1,0 +1,88 @@
+export const EXPANSIONS = {
+  classic: {
+    id: 'classic',
+    name: 'Classic',
+    shortName: 'Classic',
+    color: '#8B6914',
+    order: 0,
+  },
+  tbc: {
+    id: 'tbc',
+    name: 'The Burning Crusade',
+    shortName: 'TBC',
+    color: '#C47B00',
+    order: 1,
+  },
+  wotlk: {
+    id: 'wotlk',
+    name: 'Wrath of the Lich King',
+    shortName: 'WotLK',
+    color: '#5B9BD5',
+    order: 2,
+  },
+  cata: {
+    id: 'cata',
+    name: 'Cataclysm',
+    shortName: 'Cata',
+    color: '#C84B00',
+    order: 3,
+  },
+  mop: {
+    id: 'mop',
+    name: 'Mists of Pandaria',
+    shortName: 'MoP',
+    color: '#5A9E3C',
+    order: 4,
+  },
+  wod: {
+    id: 'wod',
+    name: 'Warlords of Draenor',
+    shortName: 'WoD',
+    color: '#7B3F9E',
+    order: 5,
+  },
+  legion: {
+    id: 'legion',
+    name: 'Legion',
+    shortName: 'Legion',
+    color: '#4A3F9E',
+    order: 6,
+  },
+  bfa: {
+    id: 'bfa',
+    name: "Battle for Azeroth",
+    shortName: 'BfA',
+    color: '#1A6B9E',
+    order: 7,
+  },
+  shadowlands: {
+    id: 'shadowlands',
+    name: 'Shadowlands',
+    shortName: 'SL',
+    color: '#8B3FAA',
+    order: 8,
+  },
+  dragonflight: {
+    id: 'dragonflight',
+    name: 'Dragonflight',
+    shortName: 'DF',
+    color: '#B87A00',
+    order: 9,
+  },
+  tww: {
+    id: 'tww',
+    name: 'The War Within',
+    shortName: 'TWW',
+    color: '#6B4A2A',
+    order: 10,
+  },
+  midnight: {
+    id: 'midnight',
+    name: 'Midnight',
+    shortName: 'Mid',
+    color: '#1A1A6E',
+    order: 11,
+  },
+}
+
+export const EXPANSION_ORDER = Object.values(EXPANSIONS).sort((a, b) => a.order - b.order).map(e => e.id)
